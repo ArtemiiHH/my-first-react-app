@@ -1,16 +1,15 @@
-import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "/vite.svg";
-import "./App.css";
-
 function App() {
-  const [message, setMessage] = useState("Salam Aleykum");
+  const animals = ["Snake", "Dragon", "Lion", "Tiger", "Zebra", "Giraffe"];
 
   return (
-    <div style={{ textAlign: "center", marginTop: "50px" }}>
-      <h1>{message}</h1>
-      <button onClick={() => setMessage("Welcome to React!")}>Click me!</button>
-    </div>
+    <>
+      <h1>Animals: </h1>
+      <ul>
+        {animals.map((animal) => {
+          return <li key={animal}>{animal}</li>;
+        })}
+      </ul>
+    </>
   );
 }
 
