@@ -4,9 +4,12 @@ import viteLogo from "/vite.svg";
 import "./App.css";
 
 function App() {
+  const [message, setMessage] = useState("Salam Aleykum");
+
   return (
-    <div>
-      <h1>Hello, World!</h1>
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      <h1>{message}</h1>
+      <button onClick={() => setMessage("Welcome to React!")}>Click me!</button>
     </div>
   );
 }
